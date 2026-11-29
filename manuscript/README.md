@@ -11,6 +11,8 @@ Public Code/Data: [https://github.com/AnishSharma1/EBV-MS_Project](https://githu
 
 ## Primary Deliverables
 
+The latest tracked PDFs are the [V20 manuscript](paper_v20_main.pdf) and [V20 supplement](paper_v20_supplement.pdf). The [supporting-materials index](../docs/supporting-materials.md) identifies the frozen evidence and available run records.
+
 | File | Description | Status |
 |---|---|---|
 | [`main.tex`](main.tex) | Main manuscript LaTeX source | V20 (V19 plus post-audit corrections; see `V20_CHANGES.md`) |

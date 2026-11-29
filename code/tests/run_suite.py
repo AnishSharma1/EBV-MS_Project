@@ -61,7 +61,7 @@ REQUIRES_PROCESSED_TIER = {
 
 # Inputs absent from every tree on this machine, so these cannot pass anywhere
 # here. Each is a real gap, recorded so it stays visible rather than being
-# mistaken for a passing suite. See CODEBASE_AUDIT_2026-10-24.md section C.
+# mistaken for a passing suite. See logs/codebase_audits/CODEBASE_AUDIT_2026-10-24.md, section C.
 MISSING_UPSTREAM_DATA = {
     "test_audit_complete_model_pipeline": "no AlphaFold 3 model root present (expects one; found none)",
     "test_build_missing_v2_af3_batches": "reads tcell_library_v2_2026-08-22/ from the CloudDocs "

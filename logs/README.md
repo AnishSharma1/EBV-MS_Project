@@ -6,6 +6,8 @@ This directory consolidates all execution logs, solver outputs, audit trails, an
 
 ## 1. Directory Structure
 
+The codebase audits from [October 16](codebase_audits/CODEBASE_AUDIT_2026-10-16.md) and [October 24](codebase_audits/CODEBASE_AUDIT_2026-10-24.md) cover repository layout, external dependencies, and test scope.
+
 ```
 logs/
 ├── solver_logs/              # Physics and structure solver runtime logs
